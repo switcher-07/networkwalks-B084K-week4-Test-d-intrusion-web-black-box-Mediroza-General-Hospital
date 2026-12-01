@@ -90,13 +90,13 @@ sur les fichiers récupérés (pas de force brute en ligne). Une seule méthode 
 | patient_report_2.pdf | `password` | Liste des 100 mots de passe les plus courants |
 | patient_report_3.pdf | `!@#$%^&` | Wordlist élargie (JTR) après échec de la petite liste |
 
-![Password Cracker - mot de passe trouvé](images/Capture_d_écran_2026-12-01_135017.png)
+![Password Cracker - mot de passe trouvé](Capture_d_écran_2026-12-01_135017.png)
 
 **Contenu déchiffré des trois rapports :**
 
-![Rapport patient 1 - Sipho Dlamini](images/Capture_d_écran_2026-12-01_134647.png)
-![Rapport patient 2 - Priya Reddy](images/Capture_d_écran_2026-12-01_135106.png)
-![Rapport patient 3 - Emily Thompson](images/Capture_d_écran_2026-12-01_135630.png)
+![Rapport patient 1 - Sipho Dlamini](Capture_d_écran_2026-12-01_134647.png)
+![Rapport patient 2 - Priya Reddy](Capture_d_écran_2026-12-01_135106.png)
+![Rapport patient 3 - Emily Thompson](Capture_d_écran_2026-12-01_135630.png)
 
 **Livrable M2 :** trois fichiers déchiffrés — le mot de passe du fichier 3 a exigé une wordlist
 plus large là où les deux premiers tombaient avec une liste minuscule.
@@ -113,7 +113,7 @@ Author   : j.malik
 Comments : DB backup moved to /old before site migration, do not delete
 ```
 
-![exiftool - métadonnées du rapport 3](images/Capture_d_écran_2026-12-01_135829.png)
+![exiftool - métadonnées du rapport 3](Capture_d_écran_2026-12-01_135829.png)
 
 En naviguant vers `/old/`, on découvre un **listing de répertoire ouvert** exposant une sauvegarde
 complète de la base : `mediroza_db_backup_2019.sql`.
